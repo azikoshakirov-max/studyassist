@@ -1,0 +1,31 @@
+/* Custom utility classes not easily handled by Tailwind CDN alone */
+
+:root {
+  --primary: #2563eb;
+  --secondary: #6366f1;
+}
+
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Ensure images don't stretch weirdly */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Custom button active state for better mobile feedback */
+.cta-button:active {
+    filter: brightness(0.9);
+}
+
+/* Scroll snap helper */
+.snap-x {
+    scroll-snap-type: x mandatory;
+}
+
+.snap-center {
+    scroll-snap-align: center;
+}

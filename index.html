@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>StudyAssist — Сделаем за тебя</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+            background-color: #f9fafb;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .bounce-in {
+            animation: bounceIn 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        @keyframes bounceIn {
+            0% { opacity: 0; transform: scale(0.9); }
+            100% { opacity: 1; transform: scale(1); }
+        }
+        .cta-button {
+            transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .cta-button:active {
+            transform: scale(0.96);
+        }
+        .service-card {
+            box-shadow: 0 4px 15px -3px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="text-slate-900 overflow-x-hidden">
+
+    <!-- Header / Logo Area -->
+    <header class="p-6 flex justify-between items-center">
+        <div class="flex items-center gap-3">
+            <img src="logo.png" alt="StudyAssist Logo" class="w-10 h-10 rounded-xl shadow-sm">
+            <span class="font-extrabold text-xl tracking-tight">StudyAssist</span>
+        </div>
+        <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="px-6 pt-4 pb-12 flex flex-col items-center text-center">
+        <h1 class="text-[36px] leading-[1.1] font-extrabold mb-4 tracking-tight">
+            СРС и учебные работы — <span class="text-blue-600">сделаем за тебя</span>
+        </h1>
+        <p class="text-slate-500 text-lg mb-8 max-w-[300px]">
+            Конспекты, СРС, презентации, тесты. Быстро, понятно и без лишней воды.
+        </p>
+
+        <!-- Main CTAs -->
+        <div class="w-full space-y-3">
+            <a href="https://t.me/+996556090443" target="_blank" class="cta-button w-full bg-sky-500 text-white py-5 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 shadow-lg shadow-sky-200">
+                <i data-lucide="send" class="w-6 h-6"></i>
+                Написать в Telegram
+            </a>
+            <a href="https://wa.me/996556090443" target="_blank" class="cta-button w-full bg-green-500 text-white py-5 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 shadow-lg shadow-green-100">
+                <i data-lucide="phone" class="w-6 h-6"></i>
+                Написать в WhatsApp
+            </a>
+            <a href="https://instagram.com/studyassist_osh" target="_blank" class="cta-button w-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 text-white py-5 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 shadow-lg shadow-pink-100">
+                <i data-lucide="instagram" class="w-6 h-6"></i>
+                Instagram
+            </a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="px-6 py-8 bg-white rounded-t-[40px] shadow-2xl">
+        <h2 class="text-2xl font-bold mb-6 px-2">Что мы делаем</h2>
+        <div class="grid grid-cols-1 gap-4">
+            <!-- Cards -->
+            <div class="service-card p-5 rounded-2xl bg-slate-50 flex justify-between items-center">
+                <div class="flex items-center gap-4">
+                    <div class="p-3 bg-blue-100 text-blue-600 rounded-xl">
+                        <i data-lucide="file-text" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <p class="font-bold text-slate-800">Реферат</p>
+                    </div>
+                </div>
+                <div class="text-blue-600 font-extrabold">249 сом</div>
+            </div>
+
+            <div class="service-card p-5 rounded-2xl bg-slate-50 flex justify-between items-center border-l-4 border-blue-500">
+                <div class="flex items-center gap-4">
+                    <div class="p-3 bg-slate-200 text-slate-600 rounded-xl">
+                        <i data-lucide="layers" class="w-5 h-5"></i>
+                    </div>
+                    <p class="font-bold text-slate-800">Все виды СРС</p>
+                </div>
+                <div class="text-slate-400 text-sm">Любой объем</div>
+            </div>
+
+            <div class="service-card p-5 rounded-2xl bg-slate-50 flex justify-between items-center">
+                <div class="flex items-center gap-4">
+                    <div class="p-3 bg-indigo-100 text-indigo-600 rounded-xl">
+                        <i data-lucide="pen-tool" class="w-5 h-5"></i>
+                    </div>
+                    <p class="font-bold text-slate-800">СРС (конспект)</p>
+                </div>
+                <div class="text-blue-600 font-extrabold">199 сом</div>
+            </div>
+
+            <div class="service-card p-5 rounded-2xl bg-slate-50 flex justify-between items-center">
+                <div class="flex items-center gap-4">
+                    <div class="p-3 bg-orange-100 text-orange-600 rounded-xl">
+                        <i data-lucide="monitor" class="w-5 h-5"></i>
+                    </div>
+                    <p class="font-bold text-slate-800">Презентации</p>
+                </div>
+                <div class="text-blue-600 font-extrabold text-right leading-tight">5 сом<br><span class="text-[10px] text-slate-400 font-normal">от 10 стр</span></div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+                <div class="service-card p-5 rounded-2xl bg-slate-50">
+                    <p class="font-bold text-slate-800 mb-2">Тест Kahoot</p>
+                    <div class="text-blue-600 font-extrabold text-xl">99 сом</div>
+                </div>
+                <div class="service-card p-5 rounded-2xl bg-slate-50">
+                    <p class="font-bold text-slate-800 mb-2 text-sm leading-tight">Тест Myquiz</p>
+                    <div class="text-blue-600 font-extrabold text-xl">79 сом</div>
+                </div>
+            </div>
+
+            <div class="service-card p-5 rounded-2xl bg-slate-50 flex justify-between items-center">
+                <div class="flex items-center gap-4">
+                    <div class="p-3 bg-green-100 text-green-600 rounded-xl">
+                        <i data-lucide="grid-3x3" class="w-5 h-5"></i>
+                    </div>
+                    <p class="font-bold text-slate-800">Кроссворд</p>
+                </div>
+                <div class="text-blue-600 font-extrabold">59 сом</div>
+            </div>
+
+            <div class="service-card p-5 rounded-2xl bg-slate-50 flex justify-between items-center">
+                <div class="flex items-center gap-4">
+                    <div class="p-3 bg-purple-100 text-purple-600 rounded-xl">
+                        <i data-lucide="megaphone" class="w-5 h-5"></i>
+                    </div>
+                    <p class="font-bold text-slate-800">Доклад</p>
+                </div>
+                <div class="text-slate-500 font-semibold italic">договорная</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why StudyAssist -->
+    <section class="px-6 py-12 bg-slate-50">
+        <h2 class="text-2xl font-bold mb-8">Почему мы?</h2>
+        <div class="flex flex-wrap gap-4">
+            <div class="flex flex-col items-center gap-2 bg-white p-4 rounded-2xl flex-1 min-w-[140px] text-center shadow-sm">
+                <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center">
+                    <i data-lucide="zap" class="w-6 h-6"></i>
+                </div>
+                <span class="font-bold text-sm">Быстро</span>
+            </div>
+            <div class="flex flex-col items-center gap-2 bg-white p-4 rounded-2xl flex-1 min-w-[140px] text-center shadow-sm">
+                <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center">
+                    <i data-lucide="sparkles" class="w-6 h-6"></i>
+                </div>
+                <span class="font-bold text-sm">Современно</span>
+            </div>
+            <div class="flex flex-col items-center gap-2 bg-white p-4 rounded-2xl flex-1 min-w-[140px] text-center shadow-sm">
+                <div class="w-12 h-12 bg-pink-100 text-pink-600 rounded-full flex items-center justify-center">
+                    <i data-lucide="message-square-off" class="w-6 h-6"></i>
+                </div>
+                <span class="font-bold text-sm text-tight">Без лишних вопросов</span>
+            </div>
+            <div class="flex flex-col items-center gap-2 bg-white p-4 rounded-2xl flex-1 min-w-[140px] text-center shadow-sm">
+                <div class="w-12 h-12 bg-green-100 text-green-600 rounded-full flex items-center justify-center">
+                    <i data-lucide="rotate-ccw" class="w-6 h-6"></i>
+                </div>
+                <span class="font-bold text-sm">Доработки без проблем</span>
+            </div>
+            <div class="flex flex-col items-center gap-2 bg-white p-4 rounded-2xl w-full text-center shadow-sm">
+                <div class="w-12 h-12 bg-gray-100 text-gray-600 rounded-full flex items-center justify-center mx-auto">
+                    <i data-lucide="shield-check" class="w-6 h-6"></i>
+                </div>
+                <span class="font-bold text-sm">Конфиденциально</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="px-6 py-12">
+        <h2 class="text-2xl font-bold mb-8">Как это работает?</h2>
+        <div class="flex overflow-x-auto gap-4 pb-4 snap-x hide-scrollbar">
+            <div class="min-w-[200px] bg-slate-900 text-white p-6 rounded-3xl snap-center flex flex-col justify-between aspect-square">
+                <span class="text-4xl font-black opacity-30">01</span>
+                <p class="font-bold text-lg">Пишешь нам</p>
+            </div>
+            <div class="min-w-[200px] bg-blue-600 text-white p-6 rounded-3xl snap-center flex flex-col justify-between aspect-square">
+                <span class="text-4xl font-black opacity-30">02</span>
+                <p class="font-bold text-lg">Согласовываем цену</p>
+            </div>
+            <div class="min-w-[200px] bg-indigo-600 text-white p-6 rounded-3xl snap-center flex flex-col justify-between aspect-square">
+                <span class="text-4xl font-black opacity-30">03</span>
+                <p class="font-bold text-lg">Делаем работу</p>
+            </div>
+            <div class="min-w-[200px] bg-green-500 text-white p-6 rounded-3xl snap-center flex flex-col justify-between aspect-square">
+                <span class="text-4xl font-black opacity-30">04</span>
+                <p class="font-bold text-lg">Ты сдаёшь</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts Section -->
+    <section class="px-6 py-12 bg-white">
+        <h2 class="text-2xl font-bold mb-6">Контакты</h2>
+        <div class="space-y-4">
+            <a href="tel:+996708723388" class="flex items-center gap-4 p-4 border border-slate-100 rounded-2xl active:bg-slate-50">
+                <div class="p-3 bg-slate-100 rounded-xl">
+                    <i data-lucide="phone" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <p class="text-xs text-slate-400">WhatsApp / Telegram</p>
+                    <p class="font-bold text-lg">+996 708 723 388</p>
+                </div>
+            </a>
+            <a href="https://instagram.com/studyassist_osh" class="flex items-center gap-4 p-4 border border-slate-100 rounded-2xl active:bg-slate-50">
+                <div class="p-3 bg-pink-100 text-pink-500 rounded-xl">
+                    <i data-lucide="instagram" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <p class="text-xs text-slate-400">Instagram</p>
+                    <p class="font-bold text-lg">@studyassist_osh</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer Disclaimer -->
+    <footer class="px-8 py-12 text-center bg-slate-50">
+        <p class="text-[10px] text-slate-400 leading-relaxed uppercase tracking-widest">
+            Важно: Мы не несем ответственность за последствия использования выполненных работ. Все материалы предоставляются в учебных целях.
+        </p>
+        <p class="mt-8 text-xs font-bold text-slate-300">© 2026 StudyAssist</p>
+    </footer>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Simple scroll reveal effect for cards
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('bounce-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card, .cta-button').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+    <style>
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body>
+</html>
